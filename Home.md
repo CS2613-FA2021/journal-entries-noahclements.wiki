@@ -1,9 +1,9 @@
-#Welcome to the journal-entries-noahclements wiki!
+# Welcome to the journal-entries-noahclements wiki!
 
-## [Python]()
+## [Python](https://github.com/CS2613-FA2021/journal-entries-noahclements/wiki/Python)
 
-## [JavaScript]()
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-noahclements/wiki/JavaScript)
 
-## [Racket]()
+## [Racket](https://github.com/CS2613-FA2021/journal-entries-noahclements/wiki/Racket)
 
-## [Matlab/Octave]()
+## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-noahclements/wiki/Matlab-Octave)
