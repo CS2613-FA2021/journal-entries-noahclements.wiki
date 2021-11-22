@@ -24,8 +24,17 @@ Any statements must be put between brackets.
 
 Besides the most obvious operators (+, -, /, *, %), there are almost endless operators to choose from with racket
 
+Recursion is done quite effectively in Racket compared to other languages, and doesn't take that much time to understand its behaviors.
+
+`(define (factorial n) (if (= n 1) 1 (* n (factorial (- n 1)))))`
+
 # Built In Data Structures
 
 # Under The Hood
 
 # Supported Paradigms
+
+# Personal Opinion
+
+I believe Racket is an interesting and unique language, however, not that amusing to program in compared to other languages.
+The syntax and structure of the language was very confusing and intimidating to approach at first, and the only thing that was really helping me out were the examples provided on D2L. Compared to Python and Java, Racket is much more complicated and shouldn't be used for programs or executables. I enjoyed learning a completely different structure and format of programming language, but I don't think I would ever use this in the future. It's neat, but seems obsolete.
