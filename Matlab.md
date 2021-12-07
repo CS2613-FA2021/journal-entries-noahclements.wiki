@@ -104,12 +104,16 @@ While Loop:
         n = n - 1;
     end
 
-# Built In Data Structures
-
-# Under The Hood
-
-# Supported Paradigms
 
 # Insights
 
 I believe Matlab is a very interesting language that I could very likely get lost in if I was involved in Data Analytics. It was a bit of a struggle at the beginning to understand the syntax and how every piece could come together to solve the question. Once I figured out how to retrieve and modify data from matrices/cells/tables, I was past the major learning curve and it was mostly smooth sailing from there. I did enjoy learning this language and creating the graphs (I am more of a visual/hands-on learner) from provided data as it gave me a good challenge. While the language was fun to learn and play around with, I don't think it would be a good first programming language. Matlab is largely focused around data analytics and matrices, which would not provide the full scope and possibilities of what a programming language such as Python or Java can do. I don't see myself ever using this in the future since I don't see myself pursuing data analytics jobs, however it is quite beneficial to learn just in case. 
+
+# References
+
+* https://www.tutorialspoint.com/matlab/matlab_syntax.htm
+* https://www.mathworks.com/help/matlab/arithmetic.html
+* https://www.mathworks.com/help/matlab/ref/function.html
+* https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html
+* https://www.mathworks.com/help/matlab/matlab_prog/loop-control-statements.html
+* https://www.mathworks.com/company/newsletters/articles/introduction-to-object-oriented-programming-in-matlab.html
